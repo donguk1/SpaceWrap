@@ -1,0 +1,4 @@
+.build/
+SpaceWrap.app/
+*.swiftpm
+.DS_Store
